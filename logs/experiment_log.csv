@@ -1,0 +1,8 @@
+Timestamp,Image,Mean,Variance,GlobalEnhancement,LocalEnhancement,GaussianSigma,MedianKernel,Restoration,Contrast,Energy,Homogeneity,Correlation
+2026-02-08T07:36:23.931659,corrupt_1.png,128.54,5113.91,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
+2026-02-08T07:36:24.341030,corrupt_2.png,96.24,2372.84,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
+2026-02-08T07:36:24.733044,corrupt_3.png,111.68,155.65,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
+2026-02-08T07:36:25.103691,corrupt_4.png,170.86,2439.11,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
+2026-02-08T07:36:25.530965,corrupt_5.png,145.74,433.60,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
+2026-02-08T07:36:25.895155,corrupt_6.png,141.16,6304.63,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
+2026-02-08T07:36:26.254439,temp.jpg,141.65,6299.52,Manual HE,Local Contrast,1.5,5x5,Inverse Filter,N/A,N/A,N/A,N/A
